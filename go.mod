@@ -1,10 +1,10 @@
 module github.com/storezhang/ddns
 
-go 1.25.0
+go 1.27
 
 require (
 	github.com/goexl/dns v0.0.7
-	github.com/goexl/gox v1.9.2
+	github.com/goexl/gox v1.9.3
 	github.com/google/go-cmp v0.7.0
 	github.com/pangum/dns v0.0.2
 	github.com/pangum/logging v0.2.0
